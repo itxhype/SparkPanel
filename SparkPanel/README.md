@@ -7,13 +7,13 @@ Electric Yellow & Deep Charcoal Hosting Control Panel with Sidebar Layout & One-
 Run on Ubuntu/Debian VPS as `root`:
 
 ```bash
-bash <(curl -s https://raw.githubusercontent.com/hypeminemusics-lab/SparkPanel/main/install.sh)
+bash <(curl -s https://raw.githubusercontent.com/itxhype/SparkPanel/main/install.sh)
 ```
 
 ## Manual Install (`git clone`)
 
 ```bash
-git clone https://github.com/hypeminemusics-lab/SparkPanel.git
+git clone https://github.com/itxhype/SparkPanel.git
 cd SparkPanel
 chmod +x install.sh
 ./install.sh
