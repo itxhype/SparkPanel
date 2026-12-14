@@ -1,0 +1,62 @@
+/* SparkPanel Electric Yellow & Deep Charcoal Global UI */
+:root {
+    --spark-bg: #0b0d12;
+    --spark-card: #141821;
+    --spark-surface: #1b202c;
+    --spark-yellow: #facc15;
+    --spark-yellow-hover: #eab308;
+    --spark-border: #262c3a;
+    --spark-text: #f8fafc;
+}
+
+body, #app {
+    background-color: var(--spark-bg) !important;
+    color: var(--spark-text) !important;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--spark-bg);
+}
+::-webkit-scrollbar-thumb {
+    background: #262c3a;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--spark-yellow);
+}
+
+button[type="submit"], .spark-btn-primary {
+    background: linear-gradient(135deg, #facc15 0%, #eab308 100%) !important;
+    color: #0b0d12 !important;
+    font-weight: 700 !important;
+    box-shadow: 0 0 15px rgba(250, 204, 21, 0.35);
+    transition: all 0.2s ease-in-out;
+}
+button[type="submit"]:hover, .spark-btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 0 22px rgba(250, 204, 21, 0.55);
+}
+
+.spark-card {
+    background-color: var(--spark-card);
+    border: 1px solid var(--spark-border);
+    border-radius: 12px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.spark-card:hover {
+    border-color: var(--spark-yellow);
+    box-shadow: 0 0 18px rgba(250, 204, 21, 0.15);
+}
+
+.xterm-viewport {
+    background-color: #080a0e !important;
+}
+
+footer, a[href*="pterodactyl.io"] {
+    display: none !important;
+}
